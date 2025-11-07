@@ -18,8 +18,7 @@ const Home = () => {
 			</a>
 			<p>
 				Made by{" "}
-				<a href="http://www.4geeksacademy.com">4Geeks Academy</a>, with
-				love!
+				<a href="https://github.com/Asiiz127">Asiiz</a>, with love &nbsp;&lt;3
 			</p>
 		</div>
 	);
